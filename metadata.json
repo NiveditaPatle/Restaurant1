@@ -1,0 +1,8 @@
+
+{
+  "name": "Lumière Dining - Premium WhatsApp-Integrated Restaurant",
+  "description": "A modern, premium restaurant website featuring digital menus, online ordering, and table reservations, all seamlessly integrated with WhatsApp.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
